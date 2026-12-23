@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cart - My shop</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Your cart</h1>
+    <p><a href="index.html">Back to the shop</a></p>
+
+    <ul id="cart"></ul>
+    <p>Total: <span id="total">0.00</span> €</p>
+
+    <form id="order-form">
+      <label for="customer-name">Your name</label>
+      <input id="customer-name" maxlength="100" required>
+      <button>Place order</button>
+    </form>
+    <p id="message"></p>
+
+    <script src="cart.js"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+body {
+  font-family: sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+#products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.product {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 16px;
+  width: 170px;
+}
+
+button {
+  background: #1f5fbf;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #767676;
+  cursor: not-allowed;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#cart li {
+  margin-bottom: 8px;
+}
