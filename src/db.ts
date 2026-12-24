@@ -6,7 +6,7 @@ export const db = mysql.createPool({
   host: "localhost",
   user: "root",
   password: process.env.DB_PASSWORD,
-  allowPublicKeyRetrieval: true, // fine here: the database is on your own computer
+  allowPublicKeyRetrieval: true, 
   database: "online_shop",
   decimalNumbers: true,
 });
