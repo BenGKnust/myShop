@@ -8,11 +8,18 @@
   </head>
   <body>
     <header>
-      <h1>My shop</h1>
-      <a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+        <h1>My shop</h1>
+           <a href="cart.html"> Cart (<span id="cart-count">0</span>)</a>
     </header>
 
-    <h2>Products</h2>
+        <h2>Products</h2>
+       <label for="sort">Sort by:</label>
+     <select id="sort">
+       <option value="default">Default</option>
+       <option value="price-asc">Price: low to high</option>
+       <option value="price-desc">Price: high to low</option>
+       <option value="name">Name: A to Z</option>
+     </select>
     <div id="products"></div>
 
     <script src="app.js"></script>

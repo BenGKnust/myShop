@@ -1,13 +1,35 @@
 const productList = document.querySelector("#products");
 const cartCount = document.querySelector("#cart-count");
+const sortSelect = document.querySelector("#sort");
+
 
 const cart = JSON.parse(localStorage.getItem("cart")) ?? [];
 
+let products = [];
+
 async function loadProducts() {
   const response = await fetch("/api/products");
-  const products = await response.json();
+  products = await response.json();
+   showProducts();
+}
 
-  for (const product of products) {
+function showProducts() {
+  const sorted = [...products];
+
+  if (sortSelect.value === "price-asc") {
+    sorted.sort((a, b) => a.price - b.price);
+  }
+
+  if (sortSelect.value === "price-desc") {
+    sorted.sort((a, b) => b.price - a.price);
+  }
+  if (sortSelect.value === "name") {
+  sorted.sort((a, b) => a.name.localeCompare(b.name));
+  }
+
+  productList.textContent = "";
+
+  for (const product of sorted) {
     showProduct(product);
   }
 }
@@ -58,5 +80,6 @@ function showCartCount() {
   cartCount.textContent = count;
 }
 
+sortSelect.addEventListener("change", showProducts);
 showCartCount();
 loadProducts();

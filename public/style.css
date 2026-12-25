@@ -13,7 +13,7 @@ body {
 
 .product {
   border: 1px solid #cccccc;
-  border-radius: 8px;
+  border-radius: 0;
   padding: 16px;
   width: 170px;
 }
@@ -22,7 +22,7 @@ button {
   background: #1f5fbf;
   color: white;
   border: none;
-  border-radius: 6px;
+  border-radius: 0;
   padding: 8px 12px;
   cursor: pointer;
 }
@@ -40,4 +40,9 @@ header {
 
 #cart li {
   margin-bottom: 8px;
+}
+
+#sort {
+  padding: 8px;
+  margin-bottom: 16px;
 }
